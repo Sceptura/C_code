@@ -6,7 +6,7 @@ Write your code in this editor and press "Run" button to compile and execute it.
 
 *******************************************************************************/
 
-#include <stdio.h> //suma a doi vectori
+//#include <stdio.h> //suma a doi vectori
 
 int main()
 {

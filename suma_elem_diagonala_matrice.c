@@ -24,8 +24,8 @@ int main(){
         }
     }
 
-    printf("Suma elementelor de pe diagonala principala este: %d", s1);
-    printf("\nSuma elementelor de pe diagonala secundara este: %d", s2);
+    printf("Suma elementelor de pe diagonala principala este: %d \n", s1);
+    printf("Suma elementelor de pe diagonala secundara este: %d", s2);
 
     return 0;
 }
