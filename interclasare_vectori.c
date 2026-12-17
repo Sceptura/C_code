@@ -1,4 +1,4 @@
-#include <stdio.h>//interclasarea a doi vectori
+#include <stdio.h>//Interclasarea a doi vectori
 
 int main(){
 
@@ -34,10 +34,31 @@ int main(){
         while(j < m)
             v3[k++] = v2[j++];
 
-    printf("Vectorul interclasat este: ");//Afisam vectorul rezultat (v3)
+    printf("Vectorul interclasat conform ordinii initiale este: ");//Afisam vectorul interclasat in ordinea initiala (v3)
 
     for(i = 0; i < k; i++)
+        printf(" %d \n", v3[i]);
+
+    int ordine = 0;//Incepem ordonarea elementelelor din noul vector (v3)
+
+    for(i = 0; i < k - 1; i++){
+        for(j = i + 1; j < k; j++){
+            if(v3[i] > v3[j]){
+                ordine = v3[i];
+                v3[i] = v3[j];
+                v3[j] = ordine;
+            }
+        }
+    }
+
+    printf("Vectorul interclasat in ordine crescatoare este: ");//Afisarea in ordine crescatoare
+    for(i = 0; i < k; i++)
+        printf(" %d \n", v3[i]);
+
+    printf("Vectorul interclasat in ordine descrescatoare este: ");//Afisam in ordine descrescatoare
+    for(i = k - 1; i >= 0; i--)
         printf(" %d ", v3[i]);
+
 
     return 0;
 }
